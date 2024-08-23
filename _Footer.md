@@ -1,0 +1,1 @@
+This wiki is still a work in progress, so a lot might be missing. Note: The game is the priority, not the Wiki! (for now)
