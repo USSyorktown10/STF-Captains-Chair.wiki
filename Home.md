@@ -1,4 +1,4 @@
-Welcome to the STF-Captains-Chair wiki!
+## Welcome to the STF-Captains-Chair wiki!
 
 # Sectors
 
