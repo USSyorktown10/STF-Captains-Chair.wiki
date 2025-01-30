@@ -1,11 +1,8 @@
-Sure! Based on the provided content from the `stf_beta_dev.py` file and `snippet.txt`, I have compiled a detailed wiki for the game, covering various aspects such as gameplay mechanics, features, systems, and resources. Below is a structured wiki entry.
 
----
-
-# Starfleet: Captain's Chair Wiki
+# STF: Captain's Chair Wiki
 
 ## Overview
-**Starfleet: Captain's Chair** is an immersive space adventure game where players take on the role of an independent commander. The objective is to build up ships, expand fleets, and become a formidable force in the universe, feared even by major factions. Players explore new worlds, engage in combat, gather resources, and undertake various missions to progress in the game.
+**STF: Captain's Chair** is an immersive space adventure game where players take on the role of an independent commander. The objective is to build up ships, expand fleets, and become a formidable force in the universe, feared even by major factions. Players explore new worlds, engage in combat, gather resources, and undertake various missions to progress in the game.
 
 ## Gameplay Mechanics
 
